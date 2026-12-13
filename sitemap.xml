@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://bunayyarobotics.github.io/</loc>
+    <image:image>
+      <image:loc>https://bunayyarobotics.github.io/assets/logo-bunayya-robotics-club-smpit-bunayya-semarang.png</image:loc>
+      <image:title>Logo Resmi Bunayya Robotics Club (BRC) SMPIT Bunayya Semarang</image:title>
+      <image:caption>Logo resmi Bunayya Robotics Club (BRC), ekstrakurikuler robotika SMPIT Bunayya Semarang.</image:caption>
+    </image:image>
+  </url>
+</urlset>
